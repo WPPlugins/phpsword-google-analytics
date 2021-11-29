@@ -2,7 +2,7 @@
 /*
 Plugin Name: PhpSword Google Analytics
 Description: Insert Google Analytics code to your WordPress website. No need to connect your account, no verification or no complex setting. Just install and activate the WordPress plugin to add the Google Analytics code to your site. You can also completely enable or disable analytic code from your website.
-Version: 1.0
+Version: 2.0
 Author: Pradnyankur Nikam
 License: GPL2
 */

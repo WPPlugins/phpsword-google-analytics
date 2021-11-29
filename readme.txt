@@ -2,7 +2,7 @@
 Contributors: phpsword
 Tags: PhpSword, Google, Google Analytics, Google Analytic, Tracking, Code, Google Analytics Dashboard, Google Analytics Widget, Web Statistics, Stats, Realtime, Yahoo, Clicky, Piwik
 Requires at least: 3.0.1
-Tested up to: 4.0.1
+Tested up to: 5.8.2
 Stable tag: trunk
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -97,6 +97,8 @@ Your suggestions and feedback are very important to us. If you have any question
 1. PhpSword Google Analytics Screenshot1
 
 == Changelog ==
+= 2.0 =
+* Second version of the plugin released on 29 November 2021.
 = 1.0 =
 * First version of the PhpSword Google Analytics WordPress plugin released and available to download on 30 October 2014.
 
