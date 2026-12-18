@@ -5,7 +5,7 @@ Tags: google analytics, analytics, tracking code, header footer, web statistics
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 4.1
+Stable tag: 4.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -69,7 +69,7 @@ This section describes **how to install and configure Google Analytics code on y
 
 = Manual Installation =
 
-1. Visit the [Pk Google Analytics WordPress plugin](https://wordpress.org/plugins/phpsword-google-analytics/ "WordPress plugin to add Google Analytics code") page and download Version 4.1 (`phpsword-google-analytics.zip`).
+1. Visit the [Pk Google Analytics WordPress plugin](https://wordpress.org/plugins/phpsword-google-analytics/ "WordPress plugin to add Google Analytics code") page and download Version 4.2 (`phpsword-google-analytics.zip`).
 2. Log in to your WordPress admin panel and go to **Plugins > Add New > Upload Plugin**.
 3. Click **Choose File**, select `phpsword-google-analytics.zip`, click **Install Now**, and then activate the plugin.
 
@@ -134,6 +134,10 @@ Your feedback and suggestions are very important to us. Please reach out through
 
 == Changelog ==
 
+= 4.2 =
+* Added tabbed navigation (**Plugin Settings** and **More Plugins**) to the admin dashboard.
+* Added the API-powered **More Plugins** card showcase with featured image hover effects, interactive JavaScript "Learn More" button effects, 12-hour transient caching, conditional asset loading, and automatic exclusion of the active plugin.
+
 = 4.1 =
 * Released on 12 December 2026.
 * Added compatibility for WordPress 7.2.
@@ -160,6 +164,9 @@ Your feedback and suggestions are very important to us. Please reach out through
 * First version of the Pk Google Analytics WordPress plugin released on 30 October 2014.
 
 == Upgrade Notice ==
+
+= 4.2 =
+Adds tabbed admin navigation and the new API-powered "More Plugins" showcase tab with conditional asset loading and transient caching.
 
 = 4.1 =
 Adds support for WordPress 7.2, header/footer placement selection, improved security, and faster loading. Existing installations default to footer placement for seamless backward compatibility.
