@@ -5,12 +5,10 @@
  * Description: Easily insert Google Analytics or other tracking codes into the header or footer of your WordPress website. No account connection, verification, or complex settings required. Enable or disable tracking code anytime.
  * Version: 4.2
  * Requires at least: 5.6
- * Tested up to: 7.2
  * Requires PHP: 7.4
  * Author: Pradnyankur Nikam
  * Author URI: https://pkplugins.com/
  * Text Domain: phpsword-google-analytics
- * Domain Path: /languages
  * License: GPL v2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  *

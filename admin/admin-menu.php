@@ -45,13 +45,13 @@ if ( ! function_exists( 'pkga_enqueue_admin_assets' ) ) {
 }
 add_action( 'admin_enqueue_scripts', 'pkga_enqueue_admin_assets' );
 
-if ( ! function_exists( 'pk_show_form_page' ) ) {
+if ( ! function_exists( 'pkga_show_form_page' ) ) {
 	/**
 	 * Display the Pk Google Analytics admin settings page with tabs.
 	 *
 	 * @return void
 	 */
-	function pk_show_form_page() {
+	function pkga_show_form_page() {
 		if ( ! current_user_can( 'manage_options' ) ) {
 			return;
 		}
@@ -96,23 +96,23 @@ if ( ! function_exists( 'pk_show_form_page' ) ) {
 	}
 }
 
-if ( ! function_exists( 'pk_add_admin_menu' ) ) {
+if ( ! function_exists( 'pkga_add_admin_menu' ) ) {
 	/**
 	 * Register the Pk Google Analytics admin menu item.
 	 *
 	 * @return void
 	 */
-	function pk_add_admin_menu() {
+	function pkga_add_admin_menu() {
 		add_menu_page(
 			__( 'Pk Google Analytics', 'phpsword-google-analytics' ),
 			__( 'Pk Analytics', 'phpsword-google-analytics' ),
 			'manage_options',
 			'phpsw_analytics',
-			'pk_show_form_page',
+			'pkga_show_form_page',
 			'dashicons-chart-line',
 			null
 		);
 	}
 }
 
-add_action( 'admin_menu', 'pk_add_admin_menu' );
+add_action( 'admin_menu', 'pkga_add_admin_menu' );

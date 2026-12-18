@@ -245,4 +245,4 @@ if ( ! class_exists( 'Pk_Google_Analytics' ) ) {
 }
 
 // Initialize the class.
-$phpsw_analytics = new Pk_Google_Analytics();
+new Pk_Google_Analytics();
